@@ -1,0 +1,40 @@
+{
+  "sourceDir": "<素材目录绝对路径，例如 D:/video/material/批次01>",
+  "sourceRoot": "<批量素材根目录绝对路径，按人名/批次建立一级子目录>",
+  "batchPeople": [],
+  "stateFile": "./data/state.json",
+  "logDir": "./logs",
+  "profileDir": "./browser-profile",
+  "dailyLimit": 100,
+  "publishTime": "18:30",
+  "category": {
+    "main": "科技",
+    "sub": "数码"
+  },
+  "defaultTags": [
+    "机械加工大全"
+  ],
+  "tagBlacklist": [
+    "日常",
+    "生活",
+    "vlog",
+    "记录",
+    "学习",
+    "开箱",
+    "测评",
+    "分享",
+    "原创",
+    "自制"
+  ],
+  "descFooter": "\n\n\"机械加工大全\"是一群机械爱好者打造的视频专栏，内容涵盖图片、视频、动画及VR等多种形式。\n本专栏资源若存在疏漏之处，或您有优质资源推荐及宝贵建议，欢迎随时与我们联系；部分资源源于网络，版权归原作者所有，若涉及侵权，也敬请版权方及时联络我们，我们及时删除。感谢您的关注与支持！",
+  "titlePrefixStrip": false,
+  "descMaxLen": 1900,
+  "tagMax": 10,
+  "headless": false,
+  "uploadTimeoutSec": 1800,
+  "creationStatement": "内容无需标注",
+  "collection": "",
+  "staggerMinutes": 0,
+  "publishMode": "immediate",
+  "gapSeconds": 90
+}

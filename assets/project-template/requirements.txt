@@ -1,0 +1,15 @@
+# Python 侧依赖（仅 batch/ 编排脚本需要；三条主链路 scripts/ 纯 Node，不需要 Python）
+#
+# 安装：pip install -r requirements.txt
+#
+# 说明：
+# - Pillow 是「封面铁律第 4 条 MAD<12 像素比对」的执行依赖，verify.py 与 make.py 均 import。
+#   缺 Pillow 时封面核验会直接 ImportError，请在首次部署时一并装好。
+# - openpyxl 仅 make.py（Excel 台账）需要。
+#
+# 可选（不属于 pip 依赖）：
+# - ffmpeg / ffprobe：仅 4K 自动识别（batch/plan.js）需要，缺失时不会崩，
+#   只跳过【4K】标题前缀。可在 config.json 的 ffprobePath 指定绝对路径，缺省走 PATH。
+
+Pillow>=9.0.0
+openpyxl>=3.0.0

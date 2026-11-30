@@ -1,0 +1,18 @@
+{
+  "profileDir": "./accounts/account2/profile",
+  "stateFile": "./accounts/account2/state.json",
+  "logDir": "./logs/account2",
+  "sourceDir": "<素材目录绝对路径，覆盖 config.json 的同名键>",
+  "dailyLimit": 66,
+  "publishMode": "immediate",
+  "publishTime": "18:30",
+  "gapSeconds": 90,
+  "category": {
+    "main": "科技",
+    "sub": "数码"
+  },
+  "defaultTags": [
+    "机械加工大全"
+  ],
+  "creationStatement": "内容无需标注"
+}

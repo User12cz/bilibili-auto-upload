@@ -1,0 +1,49 @@
+# 本目录（project-template）内的运行产物与凭据：路径相对本文件所在目录
+# 使用说明：把整个 project-template 复制成自己的工作目录后，这份 .gitignore 一并生效；
+# 若在本仓库内直接 npm install / 跑脚本，这里的规则同样兜底。
+
+# 真实登录态 / 凭据（绝对不能提交）
+accounts/*/edge-storage.json
+accounts/*/profile/
+accounts/*/state.json
+accounts/*/*.bak*
+accounts/*/*.bak.*
+browser-profile/
+*SESSDATA*
+cookies.json
+Cookies
+*.db
+*.sqlite
+
+# 运行态数据（保留示例文件）
+data/*.json
+!data/*.example.json
+data/*.jsonl
+data/*.csv
+data/run.lock
+data/current-account.txt
+
+# 日志 / 临时 / 依赖 / 报表
+logs/
+.tmp/
+reports/
+node_modules/
+
+# 批量编排运行时产物
+batch/plan.json
+batch/remaining.json
+batch/final-*.json
+batch/progress.jsonl
+batch/inventory-data.json
+batch/platform-all.json
+batch/platform-all.json.bak-*
+batch/cover-mismatch-resolved.json
+batch/run-*.log
+batch/resume-*.log
+batch/verify-all/
+
+# 编辑器 / 系统
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
