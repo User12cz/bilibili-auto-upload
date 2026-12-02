@@ -1,14 +1,14 @@
 {
   "name": "bili-uploader",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "稿件管理助手项目模板（B站批量投稿 / 封面合规 / 台账）",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Lin",
+  "license": "UNLICENSED",
+  "private": true,
   "dependencies": {
     "playwright": "^1.64.1"
   }
